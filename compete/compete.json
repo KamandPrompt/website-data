@@ -1,0 +1,244 @@
+{
+  "competitions": [
+    {
+      "id": "prometeo-iitjodhpur",
+      "name": "Prometeo - IIT Jodhpur",
+      "category": "IIT Tech Fest",
+      "typicalMonth": "January",
+      "duration": "3 days",
+      "notes": "Annual technical and entrepreneurial fest with hackathons"
+    },
+    {
+      "id": "ropar-hackathon",
+      "name": "Hackathon - IIT Ropar",
+      "category": "IIT Hackathon",
+      "typicalMonth": "January",
+      "duration": "4-5 days",
+      "notes": "Often tied to Advitiya tech fest"
+    },
+    {
+      "id": "nlp-wizard-iitkharagpur",
+      "name": "NLP Wizard - IIT Kharagpur",
+      "category": "IIT Hackathon",
+      "typicalMonth": "January",
+      "duration": "Variable",
+      "notes": "NLP-focused competition"
+    },
+    {
+      "id": "anvesha-iitpatna",
+      "name": "Anvesha - IIT Patna",
+      "category": "IIT Tech Fest",
+      "typicalMonth": "January",
+      "duration": "Multi-day",
+      "notes": "Features UI/UX and tech hackathons"
+    },
+    {
+      "id": "technex-iitbhu",
+      "name": "Technex - IIT BHU",
+      "category": "IIT Tech Fest",
+      "typicalMonth": "February",
+      "duration": "4-5 days",
+      "notes": "Major techno-management fest"
+    },
+    {
+      "id": "blithchron-iitgn",
+      "name": "Blithchron - IIT Gandhinagar",
+      "category": "IIT Cultural Fest",
+      "typicalMonth": "February",
+      "duration": "Multi-day",
+      "notes": "Cultural fest with tech events (dates vary)"
+    },
+    {
+      "id": "cepheus-iitgoa",
+      "name": "Cepheus - IIT Goa",
+      "category": "IIT Tech Fest",
+      "typicalMonth": "February",
+      "duration": "5 days",
+      "notes": "Annual technical fest with hackathons"
+    },
+    {
+      "id": "frosthack-iitmandi",
+      "name": "FrostHack/KrackHack - IIT Mandi",
+      "category": "IIT Hackathon",
+      "typicalMonth": "March",
+      "duration": "36 hours",
+      "notes": "Part of Xpecto tech fest, GenAI focus"
+    },
+    {
+      "id": "tryst-iitd",
+      "name": "Tryst - IIT Delhi",
+      "category": "IIT Tech Fest",
+      "typicalMonth": "March",
+      "duration": "3 days",
+      "notes": "Technical festival with competitions"
+    },
+    {
+      "id": "cognizance-iitr",
+      "name": "Cognizance - IIT Roorkee",
+      "category": "IIT Tech Fest",
+      "typicalMonth": "March",
+      "duration": "Multi-day",
+      "notes": "Spring semester technical fest"
+    },
+    {
+      "id": "techkriti-iitk",
+      "name": "Techkriti - IIT Kanpur",
+      "category": "IIT Tech Fest",
+      "typicalMonth": "March",
+      "duration": "4 days",
+      "notes": "Asia's largest technical fest"
+    },
+    {
+      "id": "advitiya-iropar",
+      "name": "Advitiya - IIT Ropar",
+      "category": "IIT Tech Fest",
+      "typicalMonth": "February",
+      "duration": "3 days",
+      "notes": "North India's leading tech fest"
+    },
+    {
+      "id": "saarang-iitmadras",
+      "name": "Saarang/Pragyan - IIT Madras",
+      "category": "IIT Tech Fest",
+      "typicalMonth": "January",
+      "duration": "4-5 days",
+      "notes": "Dual cultural and technical fests"
+    },
+    {
+      "id": "iitindore-techfest",
+      "name": "Fluxus - IIT Indore",
+      "category": "IIT Tech Fest",
+      "typicalMonth": "February",
+      "duration": "Multi-day",
+      "notes": "Annual techno-management fest"
+    },
+    {
+      "id": "iitdhanbad-techfest",
+      "name": "Cornucopia - IIT Dhanbad",
+      "category": "IIT Tech Fest",
+      "typicalMonth": "February",
+      "duration": "Multi-day",
+      "notes": "Techno-management festival"
+    },
+    {
+      "id": "iitguwahati-techfest",
+      "name": "Alcheringa/Techniche - IIT Guwahati",
+      "category": "IIT Tech Fest",
+      "typicalMonth": "February",
+      "duration": "4-5 days",
+      "notes": "Techniche (tech), Alcheringa (cultural)"
+    },
+    {
+      "id": "iitbhubaneswar-techfest",
+      "name": "Infinitude - IIT Bhubaneswar",
+      "category": "IIT Tech Fest",
+      "typicalMonth": "January",
+      "duration": "Multi-day",
+      "notes": "Annual technical festival"
+    },
+    {
+      "id": "gsoc",
+      "name": "Google Summer of Code",
+      "category": "Corporate Open Source",
+      "typicalMonth": "April",
+      "duration": "Application period",
+      "notes": "Coding starts May, runs through August"
+    },
+    {
+      "id": "hackon-amazon",
+      "name": "Hack in with Amazon",
+      "category": "Corporate Hackathon",
+      "typicalMonth": "May",
+      "duration": "Prototype submission",
+      "notes": "Annual tech hackathon"
+    },
+    {
+      "id": "codeforgood-jpmorgan",
+      "name": "JPMorgan Code for Good",
+      "category": "Corporate Hackathon",
+      "typicalMonth": "October",
+      "duration": "2 days",
+      "notes": "Nonprofit tech solutions"
+    },
+    {
+      "id": "hackerramp-myntra",
+      "name": "Myntra HackerRamp",
+      "category": "Corporate Hackathon",
+      "typicalMonth": "June-August",
+      "duration": "Multi-month",
+      "notes": "Fashion tech challenges"
+    },
+    {
+      "id": "adobe-india-hack",
+      "name": "Adobe India Hackathon",
+      "category": "Corporate Hackathon",
+      "typicalMonth": "June",
+      "duration": "3 months",
+      "notes": "National coding challenge"
+    },
+    {
+      "id": "amazon-ml-summer",
+      "name": "Amazon ML Summer School",
+      "category": "Corporate Training",
+      "typicalMonth": "July-September",
+      "duration": "4 weeks",
+      "notes": "3rd year+ students"
+    },
+    {
+      "id": "flipkart-grid",
+      "name": "Flipkart Grid",
+      "category": "Corporate Hackathon",
+      "typicalMonth": "July",
+      "duration": "Variable",
+      "notes": "E-commerce tech challenges"
+    },
+    {
+      "id": "amazon-ml-challenge",
+      "name": "Amazon ML Challenge",
+      "category": "Corporate Hackathon",
+      "typicalMonth": "September",
+      "duration": "Multi-week",
+      "notes": "Machine learning competition"
+    },
+    {
+      "id": "hacktoberfest",
+      "name": "Hacktoberfest",
+      "category": "Open Source",
+      "typicalMonth": "October",
+      "duration": "Whole month",
+      "notes": "Open source contributions"
+    },
+    {
+      "id": "gssoc",
+      "name": "GirlScript Summer of Code",
+      "category": "Open Source",
+      "typicalMonth": "April-May",
+      "duration": "Summer program",
+      "notes": "Women in open source"
+    },
+    {
+      "id": "google-step",
+      "name": "Google STEP Internship",
+      "category": "Internship",
+      "typicalMonth": "November",
+      "duration": "Application period",
+      "notes": "Freshman/sophomore interns"
+    },
+    {
+      "id": "microsoft-fixathon",
+      "name": "Microsoft Fixathon",
+      "category": "Corporate Hackathon",
+      "typicalMonth": "December",
+      "duration": "Multi-day",
+      "notes": "Social impact hackathon"
+    },
+    {
+      "id": "interiit-tech",
+      "name": "Inter IIT Tech Meet",
+      "category": "IIT Competition",
+      "typicalMonth": "December",
+      "duration": "3-4 days",
+      "notes": "Annual IIT sports+tech event"
+    }
+  ]
+}

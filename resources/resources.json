@@ -1,0 +1,147 @@
+{
+  "title": "KamandPrompt Resources",
+  "subtitle": "2024–25 Season",
+  "description": "A curated collection of session slides, video guides, roadmaps, and reference material shared during the 2024–25 season.",
+  "categories": [
+    {
+      "id": 1,
+      "name": "Introduction to Programming",
+      "icon": "Code",
+      "resources": [
+        {
+          "id": 1,
+          "title": "Slides & Material",
+          "type": "FileText",
+          "link": "https://drive.google.com/file/d/1ROs7O3JrVLFTInZ_Y3MQ83tTtTw0JUHq/view?usp=sharing"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Git & GitHub Essentials",
+      "icon": "GitBranch",
+      "resources": [
+        {
+          "id": 1,
+          "title": "Slides (Canva)",
+          "type": "FileText",
+          "link": "https://www.canva.com/design/DAFdPS66-rU/fRFMobOttRw7lbfhgmHHTg/view"
+        },
+        {
+          "id": 2,
+          "title": "KamandPrompt Git Repo",
+          "type": "Link",
+          "link": "https://github.com/KamandPrompt/TIPSessionGit"
+        },
+        {
+          "id": 3,
+          "title": "Video Tutorial - Git/GitHub Basics",
+          "type": "Video",
+          "link": "https://youtu.be/Ez8F0nW6S-w"
+        },
+        {
+          "id": 4,
+          "title": "Guide to Video 1",
+          "type": "Book",
+          "link": "https://drive.google.com/file/d/1MvML0eg_80lFbEkJiRFmQrWoQ_R0kNQw/view"
+        },
+        {
+          "id": 5,
+          "title": "Guide to Video 2",
+          "type": "Book",
+          "link": "https://drive.google.com/file/d/1RvzzvKSDzCpyisYR19oGbsAiXFFfRmEN/view",
+          "note": "Both videos are in the Canva slides"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "AI/ML Resources",
+      "icon": "Brain",
+      "resources": [
+        {
+          "id": 1,
+          "title": "Intro to AI/ML (Slides)",
+          "type": "FileText",
+          "link": "https://www.canva.com/design/DAGeKdyut6M/hIFekYGaXgLz2XKP2az1cw/view"
+        },
+        {
+          "id": 2,
+          "title": "Resource Sheet (CampusX Must)",
+          "type": "FolderOpen",
+          "link": "https://docs.google.com/document/d/1ZdLptEjpUKIp9l5EQuD_juiljKVAmt1cikaIaOxdMjk/edit"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Web Development",
+      "icon": "Globe",
+      "resources": [
+        {
+          "id": 1,
+          "title": "Web Dev Guide",
+          "type": "FolderOpen",
+          "link": "https://docs.google.com/document/d/1SF7CFuY5eZNi9e4QomqOK2yVIq1xMFA94MqHHqeyQyE/edit"
+        },
+        {
+          "id": 2,
+          "title": "Project Ideas for IIT Mandi Students",
+          "type": "Lightbulb",
+          "link": "https://docs.google.com/document/d/1WwFevNwANF8N_WTD_CSvA70OrfcyLIbi1RrJ75C1b2E/edit"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "App Development",
+      "icon": "Smartphone",
+      "resources": [
+        {
+          "id": 1,
+          "title": "App Dev Guide",
+          "type": "FolderOpen",
+          "link": "https://docs.google.com/document/d/1Dy5Ak11tsSPxeZJ4lAsoPdJpt9JJ03ap6OyDJ8WqMpY/edit"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Competitive Programming (CP)",
+      "icon": "Trophy",
+      "resources": [
+        {
+          "id": 1,
+          "title": "C++ Resources (Document)",
+          "type": "FolderOpen",
+          "link": "https://docs.google.com/document/d/1yQtlhSphUMrDmDGURa6IWv9s2pKDw8snHbURQmppWsE/edit"
+        },
+        {
+          "id": 2,
+          "title": "Video: C++ STL for CP",
+          "type": "Video",
+          "link": "https://www.youtube.com/watch?v=j8nAHeVKL08"
+        },
+        {
+          "id": 3,
+          "title": "CP Roadmap by IIT Mandi",
+          "type": "Map",
+          "link": "https://drive.google.com/file/d/1AyCtMgyK7YqDpwDd-zHzt4qYho4HEi-Z/view"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Bonus",
+      "icon": "Star",
+      "resources": [
+        {
+          "id": 1,
+          "title": "Resume Template (Overleaf)",
+          "type": "FileText",
+          "link": "https://www.overleaf.com/read/cbwsmhsqhjsn"
+        }
+      ]
+    }
+  ]
+}

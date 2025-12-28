@@ -1,0 +1,44 @@
+{
+    "events": [
+        {
+            "id": "mock-oa",
+            "title": "MOCK OA",
+            "description": "Second Year Placement Prep",
+            "date": "2024-09-15",
+            "image": "/events/images/1.jpg",
+            "home": true,
+            "category": "Placement",
+            "index": "01"
+        },
+        {
+            "id": "inter-iit",
+            "title": "INTER IIT",
+            "description": "Intensive Tech Bootcamp",
+            "date": "2024-11-20",
+            "image": "/events/images/2.jpg",
+            "home": true,
+            "category": "Competition",
+            "index": "02"
+        },
+        {
+            "id": "blockchain",
+            "title": "BLOCKCHAIN",
+            "description": "Decentralized Tech Session",
+            "date": "2024-10-05",
+            "image": "/events/images/3.jpg",
+            "home": true,
+            "category": "Workshop",
+            "index": "03"
+        },
+        {
+            "id": "cp-101",
+            "title": "CP 101",
+            "description": "Competitive Programming",
+            "date": "2024-08-10",
+            "image": "/events/images/4.jpg",
+            "home": true,
+            "category": "Workshop",
+            "index": "04"
+        }
+    ]
+}

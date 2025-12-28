@@ -1,0 +1,254 @@
+{
+  "years": [
+    {
+      "year": "2024",
+      "selections": [
+        {
+          "name": "Shivam Jaiswal (B22130)",
+          "imageUrl": "/gsoc/images/Shivam Jaiswal.jpeg"
+        },
+        {
+          "name": "Rudra Pratap Singh (B22126)",
+          "imageUrl": "/gsoc/images/Rudra Pratap Singh.jpeg"
+        },
+        {
+          "name": "Biswadeep Purkayastha (B21041)",
+          "imageUrl": "/gsoc/images/Biswadeep Purkayastha.jpeg"
+        },
+        {
+          "name": "Kaushik Vishwakarma (B21145)",
+          "imageUrl": "/gsoc/images/Kaushik Vishwakarma.jpeg"
+        },
+        {
+          "name": "Akarshan Kapoor (B21003)",
+          "imageUrl": "/gsoc/images/Akarshan Kapoor.jpeg"
+        },
+        {
+          "name": "Khushagra Sharma (B20251)",
+          "imageUrl": "/gsoc/images/Khushagra Sharma.jpeg"
+        },
+        {
+          "name": "Arun Patwa (B20184)",
+          "imageUrl": "/gsoc/images/Arun Patwa.jpeg"
+        },
+        {
+          "name": "Ankit Pal Singh (B20181)",
+          "imageUrl": "/gsoc/images/Ankit Pal Singh.jpeg"
+        },
+        {
+          "name": "Pushpendra Kumar (B20122)",
+          "imageUrl": "/gsoc/images/Pushpendra Kumar.jpeg"
+        }
+      ]
+    },
+    {
+      "year": "2023",
+      "selections": [
+        {
+          "name": "Mohit Verma",
+          "imageUrl": "/gsoc/images/Mohit Verma.jpeg"
+        },
+        {
+          "name": "Pushpender Chaudhary",
+          "imageUrl": "/gsoc/images/Pushpender Chaudhary.jpeg"
+        },
+        {
+          "name": "Yuvraj Aseri",
+          "imageUrl": "/gsoc/images/Yuvraj Aseri.jpeg"
+        },
+        {
+          "name": "Gayatri",
+          "imageUrl": "/gsoc/images/Gayatri.jpeg"
+        },
+        {
+          "name": "Kushagra Sharma",
+          "imageUrl": "/gsoc/images/Khushagra Sharma.jpeg"
+        },
+        {
+          "name": "Pratyush Ranjan",
+          "imageUrl": "/gsoc/images/Pratyush Ranjan.jpeg"
+        },
+        {
+          "name": "Aakarshan",
+          "imageUrl": "/gsoc/images/Akarshan Kapoor.jpeg"
+        },
+        {
+          "name": "Pratham Gupta",
+          "imageUrl": "/gsoc/images/Pratham Gupta.jpeg"
+        },
+        {
+          "name": "Dipam Turkar",
+          "imageUrl": "/gsoc/images/Dipam Turkar.jpeg"
+        }
+      ]
+    },
+    {
+      "year": "2021",
+      "selections": [
+        {
+          "name": "Priyam Seth",
+          "imageUrl": "/gsoc/images/Priyam seth.jpeg"
+        },
+        {
+          "name": "Divyasheel Kumar",
+          "imageUrl": "/gsoc/images/Divyasheel.jpeg"
+        },
+        {
+          "name": "Pranshu Kharkwal",
+          "imageUrl": "/gsoc/images/Pranshu.jpeg"
+        },
+        {
+          "name": "Nippun Sharma",
+          "imageUrl": "/gsoc/images/Nippun.jpeg"
+        },
+        {
+          "name": "Suraj Kulriya",
+          "imageUrl": "/gsoc/images/suraj Kulriya.jpeg"
+        },
+        {
+          "name": "Chandan Prakash",
+          "imageUrl": "/gsoc/images/Chandan.jpeg"
+        },
+        {
+          "name": "Sarthak Garg",
+          "imageUrl": "/gsoc/images/Sarthak garg.jpeg"
+        },
+        {
+          "name": "Rahul Saini",
+          "imageUrl": "/gsoc/images/Rahul saini.jpeg"
+        },
+        {
+          "name": "Naveen Sai",
+          "imageUrl": "/gsoc/images/Naveen Sai.jpeg"
+        },
+        {
+          "name": "Shardul Semwal",
+          "imageUrl": "/gsoc/images/Shardul Semwal.jpeg"
+        },
+        {
+          "name": "Rishabh Garg",
+          "imageUrl": "/gsoc/images/Rishabh Garg.jpeg"
+        },
+        {
+          "name": "Bhavna Kosta",
+          "imageUrl": "/gsoc/images/Bhavna Kosta.jpeg"
+        }
+      ]
+    },
+    {
+      "year": "2020",
+      "selections": [
+        {
+          "name": "Abhijeet Manhas",
+          "imageUrl": "/gsoc/images/abhijeetmanhas.jpeg"
+        },
+        {
+          "name": "Ankit Karan",
+          "imageUrl": "/gsoc/images/ankitkaran.jpg"
+        },
+        {
+          "name": "Ashutosh Sharma",
+          "imageUrl": "/gsoc/images/ashutoshsharma.jpg"
+        },
+        {
+          "name": "Jai Luthra",
+          "imageUrl": "/gsoc/images/jailuthra.jpeg"
+        },
+        {
+          "name": "Kartik Kathuria",
+          "imageUrl": "/gsoc/images/kartikkathuria.jpeg"
+        },
+        {
+          "name": "Keshav Garg",
+          "imageUrl": "/gsoc/images/keshavgarg.jpeg"
+        },
+        {
+          "name": "Manav Mehta",
+          "imageUrl": "/gsoc/images/manavmehta.jpeg"
+        },
+        {
+          "name": "Sambhav Dusad",
+          "imageUrl": "/gsoc/images/sambhavdusad.jpeg"
+        },
+        {
+          "name": "Suryavanshi Virendrasingh",
+          "imageUrl": "/gsoc/images/suryavanshi_virendrasingh.jpg"
+        }
+      ]
+    },
+    {
+      "year": "2019",
+      "selections": [
+        {
+          "name": "Vipul Sharma",
+          "imageUrl": "/gsoc/images/vipulsharma.jpg"
+        },
+        {
+          "name": "Dheeraj Yadav",
+          "imageUrl": "/gsoc/images/dheerajyadav.jpeg"
+        },
+        {
+          "name": "Sharad Shukla",
+          "imageUrl": "/gsoc/images/sharadshukla.jpg"
+        },
+        {
+          "name": "Prajjwal Jha",
+          "imageUrl": "/gsoc/images/prajjwaljha.jpg"
+        },
+        {
+          "name": "Gaurav Kumar",
+          "imageUrl": "/gsoc/images/gauravkumar.jpg"
+        }
+      ]
+    },
+    {
+      "year": "2018",
+      "selections": [
+        {
+          "name": "Abhijeet Sharma",
+          "imageUrl": "/gsoc/images/abhijeetsharma.jpg"
+        },
+        {
+          "name": "Akash Sharma",
+          "imageUrl": "/gsoc/images/akashsharma.jpg"
+        },
+        {
+          "name": "Aksh Gautam",
+          "imageUrl": "/gsoc/images/akshgautam.jpeg"
+        },
+        {
+          "name": "Sagar Gupta",
+          "imageUrl": "/gsoc/images/sagargupta.jpg"
+        },
+        {
+          "name": "Priyanshu Khandelwal",
+          "imageUrl": "/gsoc/images/priyanshukhandelwal.jpg"
+        },
+        {
+          "name": "Sahil Yadav",
+          "imageUrl": "/gsoc/images/sahilyadav.jpg"
+        },
+        {
+          "name": "Swapnil Sharma",
+          "imageUrl": "/gsoc/images/swapnilsharma2.jpg"
+        },
+        {
+          "name": "Abhigyan Khaund",
+          "imageUrl": "/gsoc/images/abhigyankhaund.jpg"
+        },
+        {
+          "name": "Chirag Vashisht",
+          "imageUrl": "/gsoc/images/chiragvashist.jpg"
+        },
+        {
+          "name": "Lakshay Arora",
+          "imageUrl": "/gsoc/images/lakshayarora.jpg"
+        },
+        {
+          "name": "Sahil Arora",
+          "imageUrl": "/gsoc/images/sahilarora.jpg"
+        }
+      ]
+    }
+  ]
+}

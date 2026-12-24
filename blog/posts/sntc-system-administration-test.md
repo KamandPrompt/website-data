@@ -22,7 +22,7 @@ Here is an overview of the problemset. All the problems were created by me and e
 
 ### Administration Problem 1
 
-Link to problem: <https://github.com/KamandPrompt/sysadmin-test/blob/master/Problemset/Administration.md>
+Link to problem: <https://github.com/KamandPrompt/sysadmin-test/blob/master/2018/Problemset/Administration.md>
 I encountered this problem when having a discussion with one of my seniors, [Abhishek Pandey](https://www.linkedin.com/in/abhishek-pandey-6b260780/), over the best way to store passwords.
 
 The ideal solution to this problem is to keep the file always encrypted and keep in in sync with some cloud storage, for instance [Dropbox](https://www.dropbox.com). Some of the softwares which already do that are [`CryFS`](https://www.cryfs.org). You could also use a combination of sofwares such as [`encfs`](https://github.com/vgough/encfs) with `dropbox client`. You could also make your own encryption and backup mechanism, such as using GPG for encryption and github for syncronization.
@@ -31,17 +31,17 @@ We were looking for a definite and robust way of how to solve it as a user. Some
 
 ### Administration Problem 2
 
-Link to problem: <https://github.com/KamandPrompt/sysadmin-test/blob/master/Problemset/Administration.md>
+Link to problem: <https://github.com/KamandPrompt/sysadmin-test/blob/master/2018/Problemset/Administration.md>
 This is a pretty straight-forward problem of installation of a software. Those who successfully installed [`streisand`](https://github.com/StreisandEffect/streisand) got 120 marks of 150. The remaining 30 marks were for the documentation and that made the difference in the marks.
 
 ### Docker problem
 
-Link to problem: <https://github.com/KamandPrompt/sysadmin-test/blob/master/Problemset/Docker.md>
+Link to problem: <https://github.com/KamandPrompt/sysadmin-test/blob/master/2018/Problemset/Docker.md>
 This is also a pretty straigh-forward problem with the aim to see if students can make an effort to learn a new technology. 100 marks straight for whosoever did it correctly, 35 marks for documentation.
 
 ### Networking Problems
 
-Link to problem: <https://github.com/KamandPrompt/sysadmin-test/blob/master/Problemset/Network.md>
+Link to problem: <https://github.com/KamandPrompt/sysadmin-test/blob/master/2018/Problemset/Network.md>
 All the networking problems were basically to test how well someone can find what he/she is looking for on the internet.
 
 ## Submissions

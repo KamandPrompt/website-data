@@ -87,7 +87,7 @@ In this case, since e is 3, we can perform this attack (aka CUBE ROOT ATTACK)
 
 and we find out that indeed, we get the flag: `crackthecode{Exodia_1$_C0m1n9!}`
 
-PFA the [code for decryption]((https://github.com/KamandPrompt/blog/blob/master/assets/files/CrackTheCode/decrypt.py)). Study the encrypt.py file first, then come to the decrypt file.
+PFA the [code for decryption](https://github.com/KamandPrompt/blog/blob/master/assets/files/CrackTheCode/decrypt.py). Study the encrypt.py file first, then come to the decrypt file.
 
 NOTE:
 

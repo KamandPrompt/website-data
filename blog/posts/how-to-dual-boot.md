@@ -6,7 +6,7 @@ For this tutorial, we will be installing *Ubuntu 19.04*. I recommend Ubuntu 19.0
 ## Making a Bootable Pendrive
 1. You will need a pen drive with at least 8GB capacity.
 2. Store the contents of the pen drive somewhere safe.
-3. Download [Ubuntu 19.04 Image](http://releases.ubuntu.com/19.04/ubuntu-19.04-desktop-amd64.iso).
+3. Download [Ubuntu 19.04 Image](https://old-releases.ubuntu.com/releases/19.04/ubuntu-19.04-desktop-amd64.iso).
 4. Download [Rufus for Windows](https://rufus.ie).
 5. Open Rufus and attach the Pendrive.
 6. Select your pen drive from the Device Dropdown menu and in Boot selection select the Ubuntu 19.04 iso file which we downloaded in step 3.

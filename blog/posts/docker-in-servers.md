@@ -48,7 +48,7 @@ Application is hosted as a virtual host on its own container.
 These services have their base-image derived from `phusion/baseimage`. This allows running multiple daemons on the containers. [Read more](https://github.com/phusion/baseimage-docker) for details.
 
 ##### Services hosting Django, Nodejs, Ruby etc
-In such applications, each application binds to a port which serves the requests, so each web server needs different ports and additional daemons running the server. We utilize `phusion/passenger` images for this. Passenger is a deployment software which uses a middleman (Nginx) to host multiple web servers on different ports. [Read more](https://github.com/phusion/assenger-docker) for details.
+In such applications, each application binds to a port which serves the requests, so each web server needs different ports and additional daemons running the server. We utilize `phusion/passenger` images for this. Passenger is a deployment software which uses a middleman (Nginx) to host multiple web servers on different ports. [Read more](https://github.com/phusion/passenger-docker) for details.
 
 ##### Database services
 * Each database has it’s storage directory mounted on the physical server.

@@ -4,7 +4,7 @@
             "id": "mock-oa",
             "title": "MOCK OA",
             "description": "Second Year Placement Prep",
-            "date": "2024-09-15",
+            "date": "2025-09-15",
             "image": "/events/images/1.jpg",
             "home": true,
             "category": "Placement",
@@ -14,7 +14,7 @@
             "id": "inter-iit",
             "title": "INTER IIT",
             "description": "Intensive Tech Bootcamp",
-            "date": "2024-11-20",
+            "date": "2025-11-20",
             "image": "/events/images/2.jpg",
             "home": true,
             "category": "Competition",
@@ -24,7 +24,7 @@
             "id": "blockchain",
             "title": "BLOCKCHAIN",
             "description": "Decentralized Tech Session",
-            "date": "2024-10-05",
+            "date": "2025-10-05",
             "image": "/events/images/3.jpg",
             "home": true,
             "category": "Workshop",
@@ -34,11 +34,40 @@
             "id": "cp-101",
             "title": "CP 101",
             "description": "Competitive Programming",
-            "date": "2024-08-10",
+            "date": "2025-08-10",
             "image": "/events/images/4.jpg",
             "home": true,
             "category": "Workshop",
             "index": "04"
+        },
+        {
+            "id": "what-the-flag",
+            "title": "WHAT THE FLAG 2019",
+            "description": "15-hour Capture The Flag contest during Utkarsh",
+            "date": "2019-03-10",
+            "home": false,
+            "category": "Competition",
+            "index": "05",
+            "blogPost": "what-the-flag-2019-editorial"
+        },
+        {
+            "id": "crack-the-code",
+            "title": "CRACK THE CODE 2019",
+            "description": "IIT Mandi's second Capture The Flag contest, played in a web terminal",
+            "date": "2019-01-27",
+            "home": false,
+            "category": "Competition",
+            "index": "06",
+            "blogPost": "crack-the-code-2019-editorial"
+        },
+        {
+            "id": "codegolf",
+            "title": "CODEGOLF",
+            "description": "Three-hour HackerEarth contest where the shortest code wins",
+            "date": "2017-07-28",
+            "home": false,
+            "category": "Competition",
+            "index": "07"
         }
     ]
 }

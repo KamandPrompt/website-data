@@ -2,7 +2,7 @@
   {
       "title":"Inventory Management",
       "description":"Inventory Manager is an online portal for the proper management of the equipments of the different clubs of IIT Mandi. It provides a platform for users to book and issue equipments, and allows the club coordinators to issue the booked item and keep a tab on the issuers and return dates. Inventory Manager has been built in Node.js and uses MongoDb for object based database. Its github repository is private currently.",
-      "Link":"https://github.com/KamandPrompt/InventoryManager",
+      "Link":"",
       "buttonText":"Learn More"
   },
   {

@@ -1,43 +1,96 @@
 {
   "years": [
     {
+      "year": 2026,
+      "selections": [
+        {
+          "name": "Garvit Khandelwal",
+          "imageUrl": "",
+          "organization": "Submitty",
+          "project": "AI/ML to Enhance and Streamline Manual/TA Grading",
+          "projectUrl": "https://summerofcode.withgoogle.com/archive/2026/projects/e3YU9deG"
+        },
+        {
+          "name": "Anish Kumar",
+          "imageUrl": "",
+          "organization": "JdeRobot",
+          "project": "RoboticsAcademy: Drone Cat-Mouse Chase with Two Concurrent Drones",
+          "projectUrl": "https://summerofcode.withgoogle.com/archive/2026/projects/BeNGJ19h"
+        },
+        {
+          "name": "Naren",
+          "imageUrl": "",
+          "organization": "Rizin",
+          "project": "Classes Analysis For C++/ObjectiveC/Swift/Dlang/Java",
+          "projectUrl": "https://summerofcode.withgoogle.com/archive/2026/projects/VYDNb6QE"
+        }
+      ]
+    },
+    {
       "year": "2024",
       "selections": [
         {
           "name": "Shivam Jaiswal (B22130)",
-          "imageUrl": "/gsoc/images/Shivam Jaiswal.jpeg"
+          "imageUrl": "/gsoc/images/Shivam Jaiswal.jpeg",
+          "organization": "The Linux Foundation",
+          "project": "Desktop Integration: Update system-config-printer for the New Architecture of printing.",
+          "projectUrl": "https://summerofcode.withgoogle.com/archive/2024/projects/YPJmdFLp"
         },
         {
           "name": "Rudra Pratap Singh (B22126)",
-          "imageUrl": "/gsoc/images/Rudra Pratap Singh.jpeg"
+          "imageUrl": "/gsoc/images/Rudra Pratap Singh.jpeg",
+          "organization": "The Linux Foundation",
+          "project": "Packaging CUPS and Printer Apps into OCI images",
+          "projectUrl": "https://summerofcode.withgoogle.com/archive/2024/projects/RTfTiMia"
         },
         {
           "name": "Biswadeep Purkayastha (B21041)",
-          "imageUrl": "/gsoc/images/Biswadeep Purkayastha.jpeg"
+          "imageUrl": "/gsoc/images/Biswadeep Purkayastha.jpeg",
+          "organization": "The Linux Foundation",
+          "project": "Desktop integration: CPDB support for the LibreOffice print dialog",
+          "projectUrl": "https://summerofcode.withgoogle.com/archive/2024/projects/7Y7YYa2G"
         },
         {
           "name": "Kaushik Vishwakarma (B21145)",
-          "imageUrl": "/gsoc/images/Kaushik Vishwakarma.jpeg"
+          "imageUrl": "/gsoc/images/Kaushik Vishwakarma.jpeg",
+          "organization": "The Linux Foundation",
+          "project": "GNOME Control Center: Finalizing the New Printing Architecture for GNOME",
+          "projectUrl": "https://summerofcode.withgoogle.com/archive/2024/projects/xa58gHA4"
         },
         {
           "name": "Akarshan Kapoor (B21003)",
-          "imageUrl": "/gsoc/images/Akarshan Kapoor.jpeg"
+          "imageUrl": "/gsoc/images/Akarshan Kapoor.jpeg",
+          "organization": "The Linux Foundation",
+          "project": "PAPPL API Bridging for Scanner Applications",
+          "projectUrl": "https://summerofcode.withgoogle.com/archive/2024/projects/6TrwzA5Q"
         },
         {
           "name": "Khushagra Sharma (B20251)",
-          "imageUrl": "/gsoc/images/Khushagra Sharma.jpeg"
+          "imageUrl": "/gsoc/images/Khushagra Sharma.jpeg",
+          "organization": "The Linux Foundation",
+          "project": "Desktop integration: CPDB support for the print dialogs of Mozilla",
+          "projectUrl": "https://summerofcode.withgoogle.com/archive/2024/projects/Ul9pUEe8"
         },
         {
           "name": "Arun Patwa (B20184)",
-          "imageUrl": "/gsoc/images/Arun Patwa.jpeg"
+          "imageUrl": "/gsoc/images/Arun Patwa.jpeg",
+          "organization": "The Linux Foundation",
+          "project": "Converting Braille embosser support into a Printer Application",
+          "projectUrl": "https://summerofcode.withgoogle.com/archive/2024/projects/rFeTbCUA"
         },
         {
           "name": "Ankit Pal Singh (B20181)",
-          "imageUrl": "/gsoc/images/Ankit Pal Singh.jpeg"
+          "imageUrl": "/gsoc/images/Ankit Pal Singh.jpeg",
+          "organization": "The Linux Foundation",
+          "project": "Make a native printer Application from Gutenprint",
+          "projectUrl": "https://summerofcode.withgoogle.com/archive/2024/projects/INz0i1dl"
         },
         {
           "name": "Pushpendra Kumar (B20122)",
-          "imageUrl": "/gsoc/images/Pushpendra Kumar.jpeg"
+          "imageUrl": "/gsoc/images/Pushpendra Kumar.jpeg",
+          "organization": "The Mifos Initiative",
+          "project": "Micro Front-ends Proof of Concept for Fineract 1.x & Mifos X",
+          "projectUrl": "https://summerofcode.withgoogle.com/archive/2024/projects/p3dFL1bk"
         }
       ]
     },
@@ -46,11 +99,17 @@
       "selections": [
         {
           "name": "Mohit Verma",
-          "imageUrl": "/gsoc/images/Mohit Verma.jpeg"
+          "imageUrl": "/gsoc/images/Mohit Verma.jpeg",
+          "organization": "The Linux Foundation",
+          "project": "GNOME Control Center: List and handle IPP print services for the New Architecture",
+          "projectUrl": "https://summerofcode.withgoogle.com/archive/2023/projects/1RcJRKse"
         },
         {
           "name": "Pushpender Chaudhary",
-          "imageUrl": "/gsoc/images/Pushpender Chaudhary.jpeg"
+          "imageUrl": "/gsoc/images/Pushpender Chaudhary.jpeg",
+          "organization": "The Mifos Initiative",
+          "project": "Mifos X Web App Enhancements",
+          "projectUrl": "https://summerofcode.withgoogle.com/archive/2023/projects/C8LhVwKG"
         },
         {
           "name": "Yuvraj Aseri",
@@ -62,23 +121,38 @@
         },
         {
           "name": "Kushagra Sharma",
-          "imageUrl": "/gsoc/images/Khushagra Sharma.jpeg"
+          "imageUrl": "/gsoc/images/Khushagra Sharma.jpeg",
+          "organization": "The Linux Foundation",
+          "project": "OpenPrinting : CPDB support for application's print dialogs: Firefox, Chromium, LibreOffice",
+          "projectUrl": "https://summerofcode.withgoogle.com/archive/2023/projects/HAgvMsZB"
         },
         {
           "name": "Pratyush Ranjan",
-          "imageUrl": "/gsoc/images/Pratyush Ranjan.jpeg"
+          "imageUrl": "/gsoc/images/Pratyush Ranjan.jpeg",
+          "organization": "The Linux Foundation",
+          "project": "Continuous Integration: Test Programs for libcupsfilters, libpappl-retrofit, libppd, CPDB, CPDB Libs",
+          "projectUrl": "https://summerofcode.withgoogle.com/archive/2023/projects/9Q3PCxCv"
         },
         {
           "name": "Aakarshan",
-          "imageUrl": "/gsoc/images/Akarshan Kapoor.jpeg"
+          "imageUrl": "/gsoc/images/Akarshan Kapoor.jpeg",
+          "organization": "The Linux Foundation",
+          "project": "Sand-Boxed Scanner Application Framework",
+          "projectUrl": "https://summerofcode.withgoogle.com/archive/2023/projects/UFP1WmKR"
         },
         {
           "name": "Pratham Gupta",
-          "imageUrl": "/gsoc/images/Pratham Gupta.jpeg"
+          "imageUrl": "/gsoc/images/Pratham Gupta.jpeg",
+          "organization": "GNOME Foundation",
+          "project": "GNOME Crosswords Anagram Support",
+          "projectUrl": "https://summerofcode.withgoogle.com/archive/2023/projects/d2r0Q6TA"
         },
         {
           "name": "Dipam Turkar",
-          "imageUrl": "/gsoc/images/Dipam Turkar.jpeg"
+          "imageUrl": "/gsoc/images/Dipam Turkar.jpeg",
+          "organization": "LibreOffice",
+          "project": "Convert Writer's Java UNO API Tests to C++",
+          "projectUrl": "https://summerofcode.withgoogle.com/archive/2023/projects/co1Noz8V"
         }
       ]
     },
@@ -87,51 +161,99 @@
       "selections": [
         {
           "name": "Priyam Seth",
-          "imageUrl": "/gsoc/images/Priyam seth.jpeg"
+          "imageUrl": "/gsoc/images/Priyam seth.jpeg",
+          "organization": "Zulip",
+          "project": "Improving the compose box and the user interface of Zulip web",
+          "projectUrl": "https://summerofcode.withgoogle.com/archive/2021/projects/5651476281556992",
+          "github": "https://github.com/Signior-X"
         },
         {
           "name": "Divyasheel Kumar",
-          "imageUrl": "/gsoc/images/Divyasheel.jpeg"
+          "imageUrl": "/gsoc/images/Divyasheel.jpeg",
+          "organization": "The Linux Foundation",
+          "project": "GUI for listing and managing available IPP services",
+          "projectUrl": "https://summerofcode.withgoogle.com/archive/2021/projects/4690129087627264",
+          "github": "https://github.com/divyashk"
         },
         {
           "name": "Pranshu Kharkwal",
-          "imageUrl": "/gsoc/images/Pranshu.jpeg"
+          "imageUrl": "/gsoc/images/Pranshu.jpeg",
+          "organization": "The Linux Foundation",
+          "project": "Create a single universal CUPS filter to replace the chain of individual filters",
+          "projectUrl": "https://summerofcode.withgoogle.com/archive/2021/projects/6547105979564032",
+          "github": "https://github.com/pranshukharkwal"
         },
         {
           "name": "Nippun Sharma",
-          "imageUrl": "/gsoc/images/Nippun.jpeg"
+          "imageUrl": "/gsoc/images/Nippun.jpeg",
+          "organization": "mlpack",
+          "project": "Revamp mlpack bindings",
+          "projectUrl": "https://summerofcode.withgoogle.com/archive/2021/projects/5342481670995968",
+          "github": "https://github.com/NippunSharma"
         },
         {
           "name": "Suraj Kulriya",
-          "imageUrl": "/gsoc/images/suraj Kulriya.jpeg"
+          "imageUrl": "/gsoc/images/suraj Kulriya.jpeg",
+          "organization": "The Linux Foundation",
+          "project": "Make All Filter Functions Work Well Even Without PPD Files",
+          "projectUrl": "https://summerofcode.withgoogle.com/archive/2021/projects/5467975515111424",
+          "github": "https://github.com/surajkulriya"
         },
         {
           "name": "Chandan Prakash",
-          "imageUrl": "/gsoc/images/Chandan.jpeg"
+          "imageUrl": "/gsoc/images/Chandan.jpeg",
+          "organization": "Sugar Labs",
+          "project": "Music Blocks Graphics Management",
+          "projectUrl": "https://summerofcode.withgoogle.com/archive/2021/projects/5816028994469888",
+          "github": "https://github.com/b18050"
         },
         {
           "name": "Sarthak Garg",
-          "imageUrl": "/gsoc/images/Sarthak garg.jpeg"
+          "imageUrl": "/gsoc/images/Sarthak garg.jpeg",
+          "organization": "Zulip",
+          "project": "Improve User Experience in Zulip Terminal",
+          "projectUrl": "https://summerofcode.withgoogle.com/archive/2021/projects/5827926691414016",
+          "github": "https://github.com/Ezio-Sarthak"
         },
         {
           "name": "Rahul Saini",
-          "imageUrl": "/gsoc/images/Rahul saini.jpeg"
+          "imageUrl": "/gsoc/images/Rahul saini.jpeg",
+          "organization": "Joomla",
+          "project": "Frontend Inline editing",
+          "projectUrl": "https://summerofcode.withgoogle.com/archive/2021/projects/4856717245939712",
+          "github": "https://github.com/rs4231199"
         },
         {
           "name": "Naveen Sai",
-          "imageUrl": "/gsoc/images/Naveen Sai.jpeg"
+          "imageUrl": "/gsoc/images/Naveen Sai.jpeg",
+          "organization": "SymPy",
+          "project": "Rational Solutions of Riccati ODEs",
+          "projectUrl": "https://summerofcode.withgoogle.com/archive/2021/projects/5537734642368512",
+          "github": "https://github.com/naveensaigit"
         },
         {
           "name": "Shardul Semwal",
-          "imageUrl": "/gsoc/images/Shardul Semwal.jpeg"
+          "imageUrl": "/gsoc/images/Shardul Semwal.jpeg",
+          "organization": "Kodi",
+          "project": "Achievement in RetroPlayer",
+          "projectUrl": "https://summerofcode.withgoogle.com/archive/2021/projects/5719506852249600",
+          "github": "https://github.com/Shardul555"
         },
         {
           "name": "Rishabh Garg",
-          "imageUrl": "/gsoc/images/Rishabh Garg.jpeg"
+          "imageUrl": "/gsoc/images/Rishabh Garg.jpeg",
+          "organization": "mlpack",
+          "project": "Improve Tree Ensemble Support",
+          "projectUrl": "https://summerofcode.withgoogle.com/archive/2021/projects/4917394429968384",
+          "github": "https://github.com/RishabhGarg108"
         },
         {
           "name": "Bhavna Kosta",
-          "imageUrl": "/gsoc/images/Bhavna Kosta.jpeg"
+          "imageUrl": "/gsoc/images/Bhavna Kosta.jpeg",
+          "organization": "The Linux Foundation",
+          "project": "Firmware and other file handling in PAPPL",
+          "projectUrl": "https://summerofcode.withgoogle.com/archive/2021/projects/6292943874293760",
+          "github": "https://github.com/BhavnaKosta"
         }
       ]
     },
@@ -140,39 +262,72 @@
       "selections": [
         {
           "name": "Abhijeet Manhas",
-          "imageUrl": "/gsoc/images/abhijeetmanhas.jpeg"
+          "imageUrl": "/gsoc/images/abhijeetmanhas.jpeg",
+          "organization": "OpenAstronomy",
+          "project": "Metadata searches using Fido",
+          "projectUrl": "https://summerofcode.withgoogle.com/archive/2020/projects/6373058639560704",
+          "github": "https://github.com/abhijeetmanhas"
         },
         {
           "name": "Ankit Karan",
-          "imageUrl": "/gsoc/images/ankitkaran.jpg"
+          "imageUrl": "/gsoc/images/ankitkaran.jpg",
+          "organization": "LabLua",
+          "project": "Lazy Configuration validator for LuaFormatter",
+          "projectUrl": "https://summerofcode.withgoogle.com/archive/2020/projects/4945537473708032",
+          "github": "https://github.com/karanankit01"
         },
         {
           "name": "Ashutosh Sharma",
-          "imageUrl": "/gsoc/images/ashutoshsharma.jpg"
+          "imageUrl": "/gsoc/images/ashutoshsharma.jpg",
+          "organization": "The Mifos Initiative",
+          "project": "Implementing configuration wizard in the web app and additional screens and workflow in Payment Hub EE Operations UI app.",
+          "projectUrl": "https://summerofcode.withgoogle.com/archive/2020/projects/5439973169299456",
+          "github": "https://github.com/spider0061"
         },
         {
           "name": "Jai Luthra",
-          "imageUrl": "/gsoc/images/jailuthra.jpeg"
+          "imageUrl": "/gsoc/images/jailuthra.jpeg",
+          "organization": "The Linux Foundation",
+          "project": "General Printer Application SDK",
+          "projectUrl": "https://summerofcode.withgoogle.com/archive/2020/projects/5724232224342016",
+          "github": "https://github.com/JaiLuthra1"
         },
         {
           "name": "Kartik Kathuria",
-          "imageUrl": "/gsoc/images/kartikkathuria.jpeg"
+          "imageUrl": "/gsoc/images/kartikkathuria.jpeg",
+          "organization": "CiviCRM",
+          "project": "Probots and GitLab to GitHub Integration",
+          "projectUrl": "https://summerofcode.withgoogle.com/archive/2020/projects/5501949916479488",
+          "github": "https://github.com/kartik1000"
         },
         {
           "name": "Keshav Garg",
-          "imageUrl": "/gsoc/images/keshavgarg.jpeg"
+          "imageUrl": "/gsoc/images/keshavgarg.jpeg",
+          "organization": "Public Lab (DIAL)",
+          "project": "PublicLab: Editor repair and fortification",
+          "projectUrl": "https://summerofcode.withgoogle.com/archive/2020/projects/5530465580089344",
+          "github": "https://github.com/keshav234156"
         },
         {
           "name": "Manav Mehta",
-          "imageUrl": "/gsoc/images/manavmehta.jpeg"
+          "imageUrl": "/gsoc/images/manavmehta.jpeg",
+          "organization": "Zulip",
+          "project": "Building an efficient Test Suite and Improving the Zulip Desktop App (Electron)",
+          "projectUrl": "https://summerofcode.withgoogle.com/archive/2020/projects/6369347787816960",
+          "github": "https://github.com/manavmehta"
         },
         {
           "name": "Sambhav Dusad",
-          "imageUrl": "/gsoc/images/sambhavdusad.jpeg"
+          "imageUrl": "/gsoc/images/sambhavdusad.jpeg",
+          "organization": "The Linux Foundation",
+          "project": "Make Printer Applications Configurable",
+          "projectUrl": "https://summerofcode.withgoogle.com/archive/2020/projects/4880658133942272"
         },
         {
           "name": "Suryavanshi Virendrasingh",
-          "imageUrl": "/gsoc/images/suryavanshi_virendrasingh.jpg"
+          "imageUrl": "/gsoc/images/suryavanshi_virendrasingh.jpg",
+          "organization": "CNCF",
+          "github": "https://github.com/virendrasuryavanshi"
         }
       ]
     },
@@ -181,23 +336,41 @@
       "selections": [
         {
           "name": "Vipul Sharma",
-          "imageUrl": "/gsoc/images/vipulsharma.jpg"
+          "imageUrl": "/gsoc/images/vipulsharma.jpg",
+          "organization": "Zulip",
+          "project": "Improvements to Zulip’s Desktop app",
+          "projectUrl": "https://summerofcode.withgoogle.com/archive/2019/projects/5480081814716416",
+          "github": "https://github.com/vsvipul"
         },
         {
           "name": "Dheeraj Yadav",
-          "imageUrl": "/gsoc/images/dheerajyadav.jpeg"
+          "imageUrl": "/gsoc/images/dheerajyadav.jpeg",
+          "organization": "The Linux Foundation",
+          "project": "Generic Framework to turn legacy drivers consisting of CUPS filters and PPDs into Printer Applications",
+          "projectUrl": "https://summerofcode.withgoogle.com/archive/2019/projects/6426363857207296",
+          "github": "https://github.com/dheeraj135"
         },
         {
           "name": "Sharad Shukla",
-          "imageUrl": "/gsoc/images/sharadshukla.jpg"
+          "imageUrl": "/gsoc/images/sharadshukla.jpg",
+          "organization": "The Linux Foundation",
+          "project": "IPP: ipptool test suite updates for IPP errata updates",
+          "projectUrl": "https://summerofcode.withgoogle.com/archive/2019/projects/4783275850072064",
+          "github": "https://github.com/Sharadd15"
         },
         {
           "name": "Prajjwal Jha",
-          "imageUrl": "/gsoc/images/prajjwaljha.jpg"
+          "imageUrl": "/gsoc/images/prajjwaljha.jpg",
+          "organization": "CERN",
+          "github": "https://github.com/JhaPrajjwal"
         },
         {
           "name": "Gaurav Kumar",
-          "imageUrl": "/gsoc/images/gauravkumar.jpg"
+          "imageUrl": "/gsoc/images/gauravkumar.jpg",
+          "organization": "LabLua",
+          "project": "Google Cloud IoT Core Interface in Lua",
+          "projectUrl": "https://summerofcode.withgoogle.com/archive/2019/projects/6751965915119616",
+          "github": "https://github.com/gaurav047"
         }
       ]
     },
@@ -206,47 +379,133 @@
       "selections": [
         {
           "name": "Abhijeet Sharma",
-          "imageUrl": "/gsoc/images/abhijeetsharma.jpg"
+          "imageUrl": "/gsoc/images/abhijeetsharma.jpg",
+          "organization": "KDE",
+          "project": "Discover: fwupd integration",
+          "projectUrl": "https://summerofcode.withgoogle.com/archive/2018/projects/5622974405148672",
+          "github": "https://github.com/abhijeet2096"
         },
         {
           "name": "Akash Sharma",
-          "imageUrl": "/gsoc/images/akashsharma.jpg"
+          "imageUrl": "/gsoc/images/akashsharma.jpg",
+          "organization": "The Linux Foundation",
+          "project": "Enhancements for ipptool",
+          "projectUrl": "https://summerofcode.withgoogle.com/archive/2018/projects/6241757859676160"
         },
         {
           "name": "Aksh Gautam",
-          "imageUrl": "/gsoc/images/akshgautam.jpeg"
+          "imageUrl": "/gsoc/images/akshgautam.jpeg",
+          "organization": "The Mifos Initiative",
+          "project": "Android Field Operations App Version 5",
+          "projectUrl": "https://summerofcode.withgoogle.com/archive/2018/projects/4793761913634816",
+          "github": "https://github.com/akshgautam"
         },
         {
           "name": "Sagar Gupta",
-          "imageUrl": "/gsoc/images/sagargupta.jpg"
+          "imageUrl": "/gsoc/images/sagargupta.jpg",
+          "organization": "Mozilla",
+          "project": "Adding and Improving Functionalities in Autowebcompat",
+          "projectUrl": "https://summerofcode.withgoogle.com/archive/2018/projects/6274816424280064",
+          "github": "https://github.com/sagarvijaygupta"
         },
         {
           "name": "Priyanshu Khandelwal",
-          "imageUrl": "/gsoc/images/priyanshukhandelwal.jpg"
+          "imageUrl": "/gsoc/images/priyanshukhandelwal.jpg",
+          "organization": "FOSSASIA",
+          "project": "Enhancements To Open Event Orga Application",
+          "projectUrl": "https://summerofcode.withgoogle.com/archive/2018/projects/5636635823702016",
+          "github": "https://github.com/Masquerade0097"
         },
         {
           "name": "Sahil Yadav",
-          "imageUrl": "/gsoc/images/sahilyadav.jpg"
+          "imageUrl": "/gsoc/images/sahilyadav.jpg",
+          "organization": "GNU Octave",
+          "project": "Octave Code Sharing",
+          "projectUrl": "https://summerofcode.withgoogle.com/archive/2018/projects/4849718693724160"
         },
         {
           "name": "Swapnil Sharma",
-          "imageUrl": "/gsoc/images/swapnilsharma2.jpg"
+          "imageUrl": "/gsoc/images/swapnilsharma2.jpg",
+          "organization": "OpenAstronomy",
+          "project": "Phase-resolved oscillations",
+          "projectUrl": "https://summerofcode.withgoogle.com/archive/2018/projects/4580171982045184",
+          "github": "https://github.com/swapsha96"
         },
         {
           "name": "Abhigyan Khaund",
-          "imageUrl": "/gsoc/images/abhigyankhaund.jpg"
+          "imageUrl": "/gsoc/images/abhigyankhaund.jpg",
+          "organization": "Zulip",
+          "project": "Zulip Electron",
+          "projectUrl": "https://summerofcode.withgoogle.com/archive/2018/projects/6274262172172288",
+          "github": "https://github.com/abhigyank"
         },
         {
           "name": "Chirag Vashisht",
-          "imageUrl": "/gsoc/images/chiragvashist.jpg"
+          "imageUrl": "/gsoc/images/chiragvashist.jpg",
+          "organization": "AOSSIE",
+          "project": "Optimization of Mind The Word",
+          "projectUrl": "https://summerofcode.withgoogle.com/archive/2018/projects/5544927601623040",
+          "github": "https://github.com/SerChirag"
         },
         {
           "name": "Lakshay Arora",
-          "imageUrl": "/gsoc/images/lakshayarora.jpg"
+          "imageUrl": "/gsoc/images/lakshayarora.jpg",
+          "organization": "phpMyAdmin",
+          "project": "General Improvements",
+          "projectUrl": "https://summerofcode.withgoogle.com/archive/2018/projects/5501169266851840"
         },
         {
           "name": "Sahil Arora",
-          "imageUrl": "/gsoc/images/sahilarora.jpg"
+          "imageUrl": "/gsoc/images/sahilarora.jpg",
+          "organization": "The Linux Foundation",
+          "project": "Improving bannertopdf filter to use QPDF instead of Poppler APIs",
+          "projectUrl": "https://summerofcode.withgoogle.com/archive/2018/projects/5412668647145472",
+          "github": "https://github.com/sahilarora535"
+        }
+      ]
+    },
+    {
+      "year": "2017",
+      "selections": [
+        {
+          "name": "Pinank Solanki",
+          "imageUrl": "/gsoc/images/pinanksolanki.jpg",
+          "organization": "MetaBrainz",
+          "project": "Add Rating System in CritiqueBrainz",
+          "projectUrl": "https://summerofcode.withgoogle.com/archive/2017/projects/4845590961717248"
+        },
+        {
+          "name": "Ayush Yadav",
+          "imageUrl": "/gsoc/images/ayushyadav.jpg",
+          "organization": "OpenAstronomy",
+          "github": "https://github.com/AyushYadav"
+        },
+        {
+          "name": "Sahil Arora",
+          "imageUrl": "/gsoc/images/sahilarora.jpg",
+          "organization": "The Linux Foundation",
+          "project": "Add support to CUPS-FILTERS for enabling conversion to and printing of PCLm files supported by IPP everywhere printers.",
+          "projectUrl": "https://summerofcode.withgoogle.com/archive/2017/projects/5722648516493312",
+          "github": "https://github.com/sahilarora535"
+        }
+      ]
+    },
+    {
+      "year": "2016",
+      "selections": [
+        {
+          "name": "Mukarram Tailor",
+          "imageUrl": "/gsoc/images/mukarramtailor.jpg",
+          "organization": "Unitex/GramLab",
+          "project": "Integration of Classic IDE and Project-oriented IDE",
+          "projectUrl": "https://summerofcode.withgoogle.com/archive/2016/projects/6306704207642624",
+          "github": "https://github.com/Mukarr"
+        },
+        {
+          "name": "Swapnil Sharma",
+          "imageUrl": "/gsoc/images/swapnilsharma1.jpg",
+          "organization": "SunPy",
+          "github": "https://github.com/swapsha96"
         }
       ]
     }

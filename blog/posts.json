@@ -1,0 +1,113 @@
+{
+  "posts": [
+    {
+      "slug": "web-development-for-freshers",
+      "title": "Get Started with Web Development for Freshers",
+      "author": "Abhigyan Khaund",
+      "date": "2020-05-25",
+      "excerpt": "A starting point for first-years: what frontend and backend mean, what to learn first, and where to learn it.",
+      "tags": [
+        "Web Dev",
+        "Beginners"
+      ]
+    },
+    {
+      "slug": "docker-in-servers",
+      "title": "Phusion Passenger + Docker in Servers",
+      "author": "Abhigyan Khaund",
+      "date": "2020-05-09",
+      "excerpt": "How the SNTC server runs many student apps in containers, with Phusion Passenger handling the requests.",
+      "tags": [
+        "Docker",
+        "Servers"
+      ]
+    },
+    {
+      "slug": "capture-the-stone-2019-editorial",
+      "title": "Capture The Stone (CTF3) 2019 Editorial",
+      "author": "Prakhar Uniyal, Akshat Malviya",
+      "date": "2019-12-25",
+      "excerpt": "Level-by-level solutions to the club's third CTF.",
+      "tags": [
+        "CTF",
+        "Security"
+      ]
+    },
+    {
+      "slug": "how-to-dual-boot",
+      "title": "How to Dual Boot?",
+      "author": "Dheeraj Yadav",
+      "date": "2019-07-29",
+      "excerpt": "Install Ubuntu next to Windows, from making a bootable pen drive to picking partitions.",
+      "tags": [
+        "Linux",
+        "Beginners"
+      ]
+    },
+    {
+      "slug": "what-the-flag-2019-editorial",
+      "title": "What the Flag (WTF) 2019 Editorial",
+      "author": "Rishi Sharma",
+      "date": "2019-07-09",
+      "excerpt": "Level-by-level solutions to What The Flag, the CTF held during Utkarsh 2019.",
+      "tags": [
+        "CTF",
+        "Security"
+      ]
+    },
+    {
+      "slug": "crack-the-code-2019-editorial",
+      "title": "Crack The Code (CTF) 2019 Editorial",
+      "author": "Akshat Malviya, Anant Mishra, Abhigyan Khaund",
+      "date": "2019-02-03",
+      "excerpt": "Level-by-level solutions to Crack The Code, by the people who set the problems.",
+      "tags": [
+        "CTF",
+        "Security"
+      ]
+    },
+    {
+      "slug": "ctf-2017-editorial",
+      "title": "CTF 2017 Editorial",
+      "author": "Abhigyan Khaund",
+      "date": "2019-01-14",
+      "excerpt": "Solutions to the first Capture The Flag contest at IIT Mandi.",
+      "tags": [
+        "CTF",
+        "Security"
+      ]
+    },
+    {
+      "slug": "welcome",
+      "title": "Welcome",
+      "author": "Aashish Kumar",
+      "date": "2019-01-10",
+      "excerpt": "The post that started the club's blog.",
+      "tags": [
+        "Club"
+      ]
+    },
+    {
+      "slug": "sntc-sysadmin-session-summary",
+      "title": "SNTC SysAdmin Session Summary",
+      "author": "Shikhar Gupta",
+      "date": "2018-03-05",
+      "excerpt": "What students discussed about improving the SNTC server: containers, monitoring and documentation.",
+      "tags": [
+        "Servers",
+        "Docker"
+      ]
+    },
+    {
+      "slug": "sntc-system-administration-test",
+      "title": "SNTC System Administration Test",
+      "author": "Sahil Arora",
+      "date": "2018-02-21",
+      "excerpt": "How IIT Mandi's student server came to be, and the test that picked the people to run it.",
+      "tags": [
+        "Servers",
+        "Club"
+      ]
+    }
+  ]
+}

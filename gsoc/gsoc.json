@@ -1,6 +1,23 @@
 {
   "years": [
     {
+      "year": 2026,
+      "selections": [
+        {
+          "name": "Garvit Khandelwal",
+          "imageUrl": ""
+        },
+        {
+          "name": "Anish Kumar",
+          "imageUrl": ""
+        },
+        {
+          "name": "Naren",
+          "imageUrl": ""
+        }
+      ]
+    },
+    {
       "year": "2024",
       "selections": [
         {

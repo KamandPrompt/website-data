@@ -1,5 +1,5 @@
 {
-  "total_members": 53,
+  "total_members": 46,
   "roles": [
     {
       "role": "Core Member",
@@ -8,7 +8,7 @@
           "name": "Akshat Mittal",
           "designation": "Core Member",
           "image": "images/akshat_mittal.jpg",
-          "linkedin": "www.linkedin.com/in/akshat-mittal-511477313",
+          "linkedin": "https://www.linkedin.com/in/akshat-mittal-511477313",
           "instagram": "https://www.instagram.com/akshat_idk_29/"
         },
         {
@@ -17,13 +17,6 @@
           "image": "images/akshat_tripathi.jpg",
           "linkedin": "https://www.linkedin.com/in/akshat-tripathi-ba6345314?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
           "instagram": "https://www.instagram.com/anshtri.1?igsh=bGUwNmw3dmZ2MTht"
-        },
-        {
-          "name": "Aman Gupta",
-          "designation": "Core Member",
-          "image": "images/aman_gupta.jpg",
-          "linkedin": "https://www.linkedin.com/in/aman-gupta-730694323/",
-          "instagram": "https://www.instagram.com/deadlyharbor/#"
         },
         {
           "name": "Aman Kumar",
@@ -37,21 +30,14 @@
           "designation": "Core Member",
           "image": "images/anish_kumar.jpg",
           "linkedin": "https://www.linkedin.com/in/anish-kumar-851830317?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
-          "instagram": "anish_k9646"
+          "instagram": "https://www.instagram.com/anish_k9646/"
         },
         {
           "name": "Anshika Goel",
           "designation": "Core Member",
           "image": "images/anshika_goel.jpg",
-          "linkedin": "www.linkedin.com/in/anshika-goel-0346a7323",
-          "instagram": "www.instagram.com/an_shika476?igsh=MTAycmluMXpuY3BuOA=="
-        },
-        {
-          "name": "Arihant kumar jain",
-          "designation": "Core Member",
-          "image": "images/arihant_kumar_jain.jpg",
-          "linkedin": "https://www.linkedin.com/in/arihant-jain-0112a6217/",
-          "instagram": null
+          "linkedin": "https://www.linkedin.com/in/anshika-goel-0346a7323",
+          "instagram": "https://www.instagram.com/an_shika476?igsh=MTAycmluMXpuY3BuOA=="
         },
         {
           "name": "Arnav Thakur",
@@ -73,13 +59,6 @@
           "image": "images/dishant_jha.jpg",
           "linkedin": "https://www.linkedin.com/in/dishant-jha-296914327",
           "instagram": "https://www.instagram.com/dishant251_51"
-        },
-        {
-          "name": "Divyansh Jindal",
-          "designation": "Core Member",
-          "image": "images/divyansh_jindal.jpg",
-          "linkedin": "https://www.linkedin.com/in/divyanshj-iitmd/",
-          "instagram": "https://www.instagram.com/divyanshjindal26/"
         },
         {
           "name": "Divyansh Negi",
@@ -113,8 +92,8 @@
           "name": "Harshit Anand",
           "designation": "Core Member",
           "image": "images/harshit_anand.jpg",
-          "linkedin": "www.linkedin.com/in/harshit-anand-478392323",
-          "instagram": "www.instagram.com/theharshit288"
+          "linkedin": "https://www.linkedin.com/in/harshit-anand-478392323",
+          "instagram": "https://www.instagram.com/theharshit288"
         },
         {
           "name": "Jayjit Singha",
@@ -155,14 +134,14 @@
           "name": "Mahak Agarwal",
           "designation": "Core Member",
           "image": "images/mahak_agarwal.jpg",
-          "linkedin": "www.linkedin.com/in/mahak-agarwal-b73aa1321",
+          "linkedin": "https://www.linkedin.com/in/mahak-agarwal-b73aa1321",
           "instagram": "https://www.instagram.com/mahakagarwal8171?igsh=MmZsaDJ6d2VyYzM4"
         },
         {
           "name": "Md Hasan Raza",
           "designation": "Core Member",
           "image": "images/md_hasan_raza.jpg",
-          "linkedin": "www.linkedin.com/in/md-hasan-raza-8817372a7",
+          "linkedin": "https://www.linkedin.com/in/md-hasan-raza-8817372a7",
           "instagram": "https://www.instagram.com/md_hasan_raza____/"
         },
         {
@@ -183,7 +162,7 @@
           "name": "Paridhi Mittal",
           "designation": "Core Member",
           "image": "images/paridhi_mittal.jpg",
-          "linkedin": "www.linkedin.com/in/paridhi-mittal-69b76531b",
+          "linkedin": "https://www.linkedin.com/in/paridhi-mittal-69b76531b",
           "instagram": "https://www.instagram.com/_paridhi.m/"
         },
         {
@@ -201,13 +180,6 @@
           "instagram": "https://www.instagram.com/ehhbefr/"
         },
         {
-          "name": "Priansh Yajnik",
-          "designation": "Core Member",
-          "image": "images/priansh_yajnik.jpg",
-          "linkedin": "https://www.linkedin.com/in/priansh-yajnik-122b26324/",
-          "instagram": "https://www.instagram.com/priansh99.94?igsh=aGFiem1uaWR3aGpu"
-        },
-        {
           "name": "Prikshya",
           "designation": "Core Member",
           "image": "images/prikshya.jpg",
@@ -215,18 +187,11 @@
           "instagram": null
         },
         {
-          "name": "Priyansh Saha",
-          "designation": "Core Member",
-          "image": "images/priyansh_saha.jpg",
-          "linkedin": "https://www.linkedin.com/in/priyansh-saha/",
-          "instagram": "https://www.instagram.com/priyanshsaha7777/"
-        },
-        {
           "name": "Ramneet kour",
           "designation": "Core Member",
           "image": "images/ramneet_kour.jpg",
           "linkedin": "https://www.linkedin.com/in/ramneet-kour-947319378?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app",
-          "instagram": "instagram.com/@ramneettt__"
+          "instagram": "https://www.instagram.com/ramneettt__/"
         },
         {
           "name": "Riddhi Maheshwari",
@@ -234,20 +199,6 @@
           "image": "images/riddhi_maheshwari.jpg",
           "linkedin": null,
           "instagram": "https://www.instagram.com/maheshwari_riddhi/"
-        },
-        {
-          "name": "Sachit Bansal",
-          "designation": "Core Member",
-          "image": "images/sachit_bansal.jpg",
-          "linkedin": "https://www.linkedin.com/in/sachit-bansal?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app",
-          "instagram": "https://www.linkedin.com/in/sachit-bansal?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app"
-        },
-        {
-          "name": "Saksham Setia",
-          "designation": "Core Member",
-          "image": "images/saksham_setia.jpg",
-          "linkedin": "https://www.linkedin.com/in/saksham-setia-187281310",
-          "instagram": "https://www.instagram.com/setia_saksham13/"
         },
         {
           "name": "Samartha Bansal",
@@ -311,13 +262,6 @@
           "image": "images/vaibhav_pal.jpg",
           "linkedin": "https://www.linkedin.com/in/vaibhav-pal-030316322?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
           "instagram": "https://www.instagram.com/225_vaibhav?igsh=MTM4dGRoeDk5NWdqbA=="
-        },
-        {
-          "name": "Vidyans Sankalp",
-          "designation": "Core Member",
-          "image": "images/vidyans_sankalp.jpg",
-          "linkedin": "https://www.linkedin.com/in/vidyans-sankalp-a36b84304?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
-          "instagram": "https://www.instagram.com/sankvid26?igsh=MTk4MDYyNXVhczNhaQ=="
         }
       ]
     },
@@ -325,12 +269,12 @@
       "role": "Coordinator",
       "members": [
         {
-          "name": "Harshit Jain",
+          "name": "Aman Gupta",
           "designation": "Coordinator",
-          "image": "images/harshit_jain.jpg",
-          "linkedin": "https://www.linkedin.com/in/harshit-jain-qt/",
-          "phone": "+91 94185 39191",
-          "instagram": null
+          "image": "images/aman_gupta.jpg",
+          "linkedin": "https://www.linkedin.com/in/aman-gupta-730694323/",
+          "phone": "+91 75977 59385",
+          "instagram": "https://www.instagram.com/deadlyharbor/#"
         }
       ]
     },
@@ -338,18 +282,25 @@
       "role": "Co coordinators",
       "members": [
         {
-          "name": "Arka Mukhopadhyay",
-          "designation": "Co coordinators",
-          "image": "images/arka_mukhopadhyay.jpg",
-          "linkedin": "https://www.linkedin.com/in/arka-qchaos",
-          "instagram": "https://www.instagram.com/_qcha0s"
+          "name": "Arihant Kumar Jain",
+          "designation": "Co-coordinator",
+          "image": "images/arihant_kumar_jain.jpg",
+          "linkedin": "https://www.linkedin.com/in/arihant-jain-0112a6217/",
+          "instagram": null
         },
         {
-          "name": "Shubh Sahu",
-          "designation": "Co coordinators",
-          "image": "images/shubh_sahu.jpg",
-          "linkedin": "https://in.linkedin.com/in/shubhxtech",
-          "instagram": "https://www.instagram.com/sahoo_shubh/"
+          "name": "Priansh Yajnik",
+          "designation": "Co-coordinator",
+          "image": "images/priansh_yajnik.jpg",
+          "linkedin": "https://www.linkedin.com/in/priansh-yajnik-122b26324/",
+          "instagram": "https://www.instagram.com/priansh99.94?igsh=aGFiem1uaWR3aGpu"
+        },
+        {
+          "name": "Priyansh Saha",
+          "designation": "Co-coordinator",
+          "image": "images/priyansh_saha.jpg",
+          "linkedin": "https://www.linkedin.com/in/priyansh-saha/",
+          "instagram": "https://www.instagram.com/priyanshsaha7777/"
         }
       ]
     },
@@ -357,32 +308,32 @@
       "role": "Domain Leads",
       "members": [
         {
-          "name": "Gaurav Kushwaha",
-          "designation": "Domain Leads",
-          "image": "images/gaurav_kushwaha.jpg",
-          "linkedin": "https://www.linkedin.com/in/gaurav-kushwaha-friday-code?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
-          "instagram": "https://www.instagram.com/kush.gaurav12?igsh=cDN6NnZjcHh5djlk"
+          "name": "Vidyans Sankalp",
+          "designation": "Domain Lead",
+          "image": "images/vidyans_sankalp.jpg",
+          "linkedin": "https://www.linkedin.com/in/vidyans-sankalp-a36b84304?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
+          "instagram": "https://www.instagram.com/sankvid26?igsh=MTk4MDYyNXVhczNhaQ=="
         },
         {
-          "name": "Honey Gupta",
-          "designation": "Domain Leads",
-          "image": "images/honey_gupta.jpg",
-          "linkedin": "https://www.linkedin.com/in/honey-gupta-2863b0296",
-          "instagram": "https://www.instagram.com/honey.iitm?igsh=ZDd2dGY4NGN4azli"
+          "name": "Saksham Setia",
+          "designation": "Domain Lead",
+          "image": "images/saksham_setia.jpg",
+          "linkedin": "https://www.linkedin.com/in/saksham-setia-187281310",
+          "instagram": "https://www.instagram.com/setia_saksham13/"
         },
         {
-          "name": "Piyush Kumar",
-          "designation": "Domain Leads",
-          "image": "images/piyush_kumar.jpg",
-          "linkedin": "https://www.linkedin.com/in/piyush-kumar-852082281?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
-          "instagram": "https://www.instagram.com/pihu_26112005?igsh=cHg2NnBiZW9wZXNm"
+          "name": "Sachit Bansal",
+          "designation": "Domain Lead",
+          "image": "images/sachit_bansal.jpg",
+          "linkedin": "https://www.linkedin.com/in/sachit-bansal?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app",
+          "instagram": "https://www.linkedin.com/in/sachit-bansal?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app"
         },
         {
-          "name": "Pranab Ray",
-          "designation": "Domain Leads",
-          "image": "images/pranab_ray.jpg",
-          "linkedin": "https://www.linkedin.com/in/pranab-ray-4a91a623b/",
-          "instagram": "https://www.instagram.com/pranab_0501?igsh=cGJzNjkxeHRzZTJp"
+          "name": "Divyansh Jindal",
+          "designation": "Domain Lead",
+          "image": "images/divyansh_jindal.jpg",
+          "linkedin": "https://www.linkedin.com/in/divyanshj-iitmd/",
+          "instagram": "https://www.instagram.com/divyanshjindal26/"
         }
       ]
     },

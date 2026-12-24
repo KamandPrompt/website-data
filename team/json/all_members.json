@@ -7,7 +7,7 @@
         {
           "name": "Abhinav Sharma",
           "designation": "Core Member",
-          "image": "images/abhinav_sharma.png"
+          "image": "images/abhinav_sharma.jpg"
         },
         {
           "name": "Abhishek Gupta",
@@ -17,22 +17,22 @@
         {
           "name": "Abhishek Shahi",
           "designation": "Core Member",
-          "image": "images/abhishek_shahi.png"
+          "image": "images/abhishek_shahi.jpg"
         },
         {
           "name": "Agam Jot Singh",
           "designation": "Core Member",
-          "image": "images/agam_jot_singh.jpeg"
+          "image": "images/agam_jot_singh.jpg"
         },
         {
           "name": "Anuraj KTK",
           "designation": "Core Member",
-          "image": "images/anuraj_ktk.jpeg"
+          "image": "images/anuraj_ktk.jpg"
         },
         {
           "name": "Ariyan Bhakt",
           "designation": "Core Member",
-          "image": "images/ariyan_bhakt.jpeg"
+          "image": "images/ariyan_bhakt.jpg"
         },
         {
           "name": "Aryan Jain",
@@ -42,7 +42,7 @@
         {
           "name": "Aryan Raj",
           "designation": "Core Member",
-          "image": "images/aryan_raj.png"
+          "image": "images/aryan_raj.jpg"
         },
         {
           "name": "Aryan Sisodiya",
@@ -57,7 +57,7 @@
         {
           "name": "Daksh Rathi",
           "designation": "Core Member",
-          "image": "images/daksh_rathi.jpeg"
+          "image": "images/daksh_rathi.jpg"
         },
         {
           "name": "Deepak",
@@ -72,7 +72,7 @@
         {
           "name": "Farhan Alam",
           "designation": "Core Member",
-          "image": "images/farhan_alam.png"
+          "image": "images/farhan_alam.jpg"
         },
         {
           "name": "Govind Garg",
@@ -97,7 +97,7 @@
         {
           "name": "Mannat Kathuria",
           "designation": "Core Member",
-          "image": "images/mannat_kathuria.jpeg"
+          "image": "images/mannat_kathuria.jpg"
         },
         {
           "name": "Md Shadan",
@@ -122,7 +122,7 @@
         {
           "name": "Palak Mittal",
           "designation": "Core Member",
-          "image": "images/palak_mittal.png"
+          "image": "images/palak_mittal.jpg"
         },
         {
           "name": "Parth Pandey",
@@ -132,7 +132,7 @@
         {
           "name": "Parth Soni",
           "designation": "Core Member",
-          "image": "images/parth_soni.png"
+          "image": "images/parth_soni.jpg"
         },
         {
           "name": "Piyush",
@@ -157,7 +157,7 @@
         {
           "name": "Reman Dey",
           "designation": "Core Member",
-          "image": "images/reman_dey.png"
+          "image": "images/reman_dey.jpg"
         },
         {
           "name": "Ritika Sewaramani",
@@ -167,7 +167,7 @@
         {
           "name": "Rudr Ahuja",
           "designation": "Core Member",
-          "image": "images/rudr_ahuja.jpeg"
+          "image": "images/rudr_ahuja.jpg"
         },
         {
           "name": "Sahaj Singhal",
@@ -177,7 +177,7 @@
         {
           "name": "Sampada Singh",
           "designation": "Core Member",
-          "image": "images/sampada_singh.png"
+          "image": "images/sampada_singh.jpg"
         },
         {
           "name": "Shivam Nagar",
@@ -202,7 +202,7 @@
         {
           "name": "Tarun Tiwari",
           "designation": "Core Member",
-          "image": "images/tarun_tiwari.png"
+          "image": "images/tarun_tiwari.jpg"
         },
         {
           "name": "Vaibhav Chaudhary",
@@ -212,12 +212,12 @@
         {
           "name": "Vedansh Tyagi",
           "designation": "Core Member",
-          "image": "images/vedansh_tyagi.jpeg"
+          "image": "images/vedansh_tyagi.jpg"
         },
         {
           "name": "Vishnu Vardhan Reddy",
           "designation": "Core Member",
-          "image": "images/vishnu_vardhan_reddy.jpeg"
+          "image": "images/vishnu_vardhan_reddy.jpg"
         }
       ]
     },
@@ -227,7 +227,9 @@
         {
           "name": "Priansh Yajnik",
           "designation": "Coordinator",
-          "image": "images/priansh_yajnik.jpeg"
+          "image": "images/priansh_yajnik.jpg",
+          "linkedin": "https://www.linkedin.com/in/priansh-yajnik-122b26324/",
+          "instagram": "https://www.instagram.com/priansh99.94"
         }
       ]
     },
@@ -236,18 +238,23 @@
       "members": [
         {
           "name": "Arihant Kumar Jain",
-          "designation": "Co coordinators",
-          "image": "images/arihant_kumar_jain.jpg"
+          "designation": "Co-coordinator",
+          "image": "images/arihant_kumar_jain.jpg",
+          "linkedin": "https://www.linkedin.com/in/arihant-jain-0112a6217/"
         },
         {
           "name": "Utkarsh Sahu",
-          "designation": "Co coordinators",
-          "image": "images/utkarsh_sahu.jpeg"
+          "designation": "Co-coordinator",
+          "image": "images/utkarsh_sahu.jpg",
+          "linkedin": "https://www.linkedin.com/in/utkarsh-sahu-989b22269",
+          "instagram": "https://www.instagram.com/the.hadamard.gate"
         },
         {
           "name": "Priyansh Saha",
-          "designation": "Co coordinators",
-          "image": "images/priyansh_saha.jpg"
+          "designation": "Co-coordinator",
+          "image": "images/priyansh_saha.jpg",
+          "linkedin": "https://www.linkedin.com/in/priyansh-saha/",
+          "instagram": "https://www.instagram.com/priyanshsaha7777/"
         }
       ]
     },
@@ -256,23 +263,29 @@
       "members": [
         {
           "name": "Saksham Setia",
-          "designation": "Domain Leads",
-          "image": "images/saksham_setia.jpg"
+          "designation": "Domain Lead",
+          "image": "images/saksham_setia.jpg",
+          "linkedin": "https://www.linkedin.com/in/saksham-setia-187281310",
+          "instagram": "https://www.instagram.com/setia_saksham13/"
         },
         {
           "name": "Vansh Pandey",
-          "designation": "Domain Leads",
+          "designation": "Domain Lead",
           "image": "images/vansh_pandey.jpg"
         },
         {
           "name": "Divyansh Jindal",
-          "designation": "Domain Leads",
-          "image": "images/divyansh_jindal.jpg"
+          "designation": "Domain Lead",
+          "image": "images/divyansh_jindal.jpg",
+          "linkedin": "https://www.linkedin.com/in/divyanshj-iitmd/",
+          "instagram": "https://www.instagram.com/divyanshjindal26/"
         },
         {
           "name": "Vidyans Sankalp",
-          "designation": "Domain Leads",
-          "image": "images/vidyans_sankalp.jpg"
+          "designation": "Domain Lead",
+          "image": "images/vidyans_sankalp.jpg",
+          "linkedin": "https://www.linkedin.com/in/vidyans-sankalp-a36b84304",
+          "instagram": "https://www.instagram.com/sankvid26"
         }
       ]
     },
@@ -282,22 +295,29 @@
         {
           "name": "Harshit Jain",
           "designation": "Mentor",
-          "image": "images/harshit_jain.jpg"
+          "image": "images/harshit_jain.jpg",
+          "linkedin": "https://www.linkedin.com/in/harshit-jain-qt/"
         },
         {
           "name": "Honey Gupta",
           "designation": "Mentor",
-          "image": "images/honey_gupta.jpg"
+          "image": "images/honey_gupta.jpg",
+          "linkedin": "https://www.linkedin.com/in/honey-gupta-2863b0296",
+          "instagram": "https://www.instagram.com/honey.iitm"
         },
         {
           "name": "Shubh Sahu",
           "designation": "Mentor",
-          "image": "images/shubh_sahu.jpg"
+          "image": "images/shubh_sahu.jpg",
+          "linkedin": "https://in.linkedin.com/in/shubhxtech",
+          "instagram": "https://www.instagram.com/sahoo_shubh/"
         },
         {
           "name": "Arka Mukhopadhyay",
           "designation": "Mentor",
-          "image": "images/arka_mukhopadhyay.jpg"
+          "image": "images/arka_mukhopadhyay.jpg",
+          "linkedin": "https://www.linkedin.com/in/arka-qchaos",
+          "instagram": "https://www.instagram.com/_qcha0s"
         }
       ]
     }
